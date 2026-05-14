@@ -1,0 +1,12 @@
+target/
+Cargo.lock
+__pycache__/
+*.pyc
+venv/
+.env
+*.npz
+*.pkl
+*.pth
+*.pt
+cm-biovite-server
+lfw_dataset/
